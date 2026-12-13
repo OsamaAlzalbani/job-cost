@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كم تكلفني الوظيفة؟</title>
+<meta name="claude:search" content="حاسبة بالعربية لتكلفة الموظف السنوية على المنشأة في السعودية: الراتب والتأمينات الاجتماعية ومخصص نهاية الخدمة والتأمين الطبي ورسوم الوافدين. تصميم أبيض وأسود مع برتقالي، ونتيجة كبيرة مع شريط تفصيل.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="كم تكلفني الوظيفة؟">
+<meta property="og:description" content="تدخل الراتب، وتطلع لك تكلفة الموظف الكاملة على المنشأة: التأمينات ونهاية الخدمة والتأمين الطبي ورسوم الوافدين.">
+<meta property="og:url" content="https://osamaalzalbani.github.io/job-cost/">
+<meta property="og:image" content="https://osamaalzalbani.github.io/job-cost/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="تدخل الراتب، وتطلع لك تكلفة الموظف الكاملة على المنشأة: التأمينات ونهاية الخدمة والتأمين الطبي ورسوم الوافدين.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#111214);--soft:light-dark(#f3f3f1,#1b1c1f);--card:light-dark(#fff,#18191c);--ink:light-dark(#111,#f2f2f0);--mut:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#e4e4e0,#2c2d31);
+--acc:light-dark(#e8501a,#ff7a45);--accB:light-dark(#fff0e9,rgba(255,122,69,.13));--g2:var(--acc);
+--c1:light-dark(#111,#f2f2f0);--c2:light-dark(#e8501a,#ff7a45);--c3:light-dark(#b9b9b3,#5c5d62);--c4:light-dark(#c0261c,#ff7b72);--gold:var(--acc);--goldB:var(--accB)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+button,input,select{font:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{max-width:1040px;margin:auto;padding:0 18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.top b{font-weight:700}.top a{color:var(--mut);font-size:14px;text-decoration:none}
+.hero{padding:34px 0 26px}
+.hero h1{margin:0 0 10px;font-size:clamp(32px,7vw,52px);line-height:1.08;letter-spacing:-.01em}
+.hero p{margin:0;color:var(--mut);max-width:36em;font-size:17px}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}.slip{position:sticky;top:16px}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:18px}
+.box h2{margin:0 0 14px;font-size:17px}
+.f{display:grid;gap:6px;margin-bottom:16px}.f:last-child{margin-bottom:0}
+.f>span{font-size:14px;color:var(--mut)}
+.net{display:flex;align-items:center;gap:8px;border-bottom:3px solid var(--ink);padding:0 2px}
+.net input{border:0;background:none;color:var(--ink);font-size:clamp(36px,9vw,48px);font-weight:700;width:100%;min-height:70px;outline:0}
+.net b{color:var(--mut);font-weight:500}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:var(--soft);border-radius:12px;padding:4px}
+.seg button{min-height:44px;border:0;border-radius:9px;background:none;color:var(--ink);cursor:pointer;font-size:14px;line-height:1.3;padding:4px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:500}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pct{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--soft);padding-inline:12px}
+.pct input{border:0;background:none;color:var(--ink);min-height:46px;width:100%;font-size:16px;outline:0}
+.pct b{color:var(--mut);font-weight:500;font-size:14px}
+.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+.slip{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.08)}
+.slip header{background:var(--ink);color:var(--bg);padding:18px 20px}
+.slip header span{font-size:14px;opacity:.75}
+.slip .big{font-size:clamp(38px,9vw,54px);font-weight:700;line-height:1.1;color:var(--acc)}
+.slip .sub{font-size:14px;opacity:.8}
+.slip .in{padding:18px 20px}
+.slip .perf{height:14px;background:radial-gradient(circle at 7px 0,var(--bg) 6px,transparent 6.5px) 0 0/14px 14px repeat-x}
+.stack{display:flex;height:16px;border-radius:99px;overflow:hidden;margin:0 0 12px;background:var(--soft)}
+.stack i{display:block;height:100%}
+.lg{display:grid}
+.lg div{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:9px 0;border-top:1px dashed var(--line)}
+.lg div:first-child{border-top:0}
+.lg em{font-style:normal;display:flex;align-items:center;gap:8px}
+.lg em::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--k)}
+.lg b{font-variant-numeric:tabular-nums}
+.tot{font-weight:700;border-top:2px solid var(--ink)!important}
+.ded b{color:var(--c4)}
+.warn{padding:12px 14px;border-radius:12px;background:var(--accB);font-size:14px;margin-top:10px;border-inline-start:3px solid var(--acc)}
+.copy{min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--acc);color:#fff;cursor:pointer;font-weight:500}
+.clause{background:var(--soft);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:15px;white-space:pre-line}
+.lbl{font-size:13px;color:var(--mut);margin:18px 0 6px}
+.foot{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;font-size:13px;color:var(--mut);padding:20px 0 34px;border-top:1px solid var(--line)}
+.foot b{color:var(--ink)}
+</style>
+<style>
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.three button{min-height:44px;border:0;border-radius:9px;background:none;color:var(--ink);cursor:pointer;font-size:13px;line-height:1.3;padding:4px}
+.three button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:500}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.kpi div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.kpi span{display:block;font-size:13px;color:var(--mut)}.kpi b{font-size:22px}
+.f[hidden]{display:none}
+@media(max-width:859px){.grid>div:last-child{order:-1}}
+.lg small{color:var(--mut);font-size:12px;display:block}
+</style>
+<div class="app">
+<div class="top"><b dir="ltr">Osama Alzalabni</b><span style="color:var(--mut);font-size:14px">أدوات الموارد البشرية</span></div>
+<header class="hero">
+ <h1>كم تكلفني الوظيفة؟</h1>
+ <p>الراتب مو هو التكلفة. أدخل راتب الموظف، وتطلع لك تكلفته الكاملة على المنشأة شهرياً وسنوياً.</p>
+</header>
+<div class="grid">
+<div>
+<section class="box">
+ <h2>الراتب</h2>
+ <label class="f"><span>الراتب الأساسي الشهري</span>
+  <div class="net"><input id="b" type="number" inputmode="decimal" min="0" step="100" value="5000"><b>ريال</b></div></label>
+ <div class="row">
+  <label class="f"><span>بدل السكن من الأساسي</span><div class="pct"><input id="h" type="number" min="0" max="100" value="25"><b>%</b></div></label>
+  <label class="f"><span>بدل النقل من الأساسي</span><div class="pct"><input id="t" type="number" min="0" max="100" value="10"><b>%</b></div></label>
+ </div>
+ <label class="f"><span>بدلات شهرية أخرى ثابتة</span><div class="pct"><input id="o" type="number" min="0" step="50" value="0"><b>ريال</b></div></label>
+</section>
+<section class="box">
+ <h2>الموظف</h2>
+ <div class="f"><span>الجنسية</span><div class="seg" id="nat"><button data-v="sa" aria-pressed="true">سعودي</button><button data-v="nsa" aria-pressed="false">غير سعودي</button></div></div>
+ <div class="f" id="sysF"><span>نظام التأمينات</span><div class="seg" id="sys"><button data-v="new" aria-pressed="true">أول اشتراك بعد 3 يوليو 2024</button><button data-v="old" aria-pressed="false">له اشتراك سابق</button></div></div>
+ <div class="f" id="levF" hidden><span>المقابل المالي الشهري</span><div class="three" id="lev" style="background:var(--soft);border-radius:12px;padding:4px"><button data-v="800" aria-pressed="true">800 — الوافدون أكثر</button><button data-v="700" aria-pressed="false">700 — الوافدون أقل أو مساوين</button><button data-v="0" aria-pressed="false">معفاة</button></div>
+  <p class="hint">يعتمد على عدد الوافدين مقارنة بالسعوديين في المنشأة، وبعض المنشآت الصغيرة معفاة. تأكد من قوى.</p></div>
+ <label class="f"><span>سنوات الخدمة المتوقعة (لمخصص نهاية الخدمة)</span><div class="pct"><input id="y" type="number" min="0" max="40" step="1" value="1"><b>سنة</b></div></label>
+</section>
+<section class="box">
+ <h2>تكاليف سنوية أخرى</h2>
+ <div class="row">
+  <label class="f"><span>التأمين الطبي</span><div class="pct"><input id="m" type="number" min="0" step="100" value="3000"><b>ريال</b></div></label>
+  <label class="f"><span>تذاكر ومزايا أخرى</span><div class="pct"><input id="x" type="number" min="0" step="100" value="0"><b>ريال</b></div></label>
+ </div>
+ <p class="hint">رقم التأمين الطبي مثال فقط؛ ضع قيمة وثيقتكم الفعلية.</p>
+</section>
+</div>
+<div>
+<section class="slip" aria-live="polite">
+ <header><span>التكلفة السنوية الكاملة على المنشأة</span><div class="big" id="rA"></div><div class="sub" id="rM"></div></header>
+ <div class="perf" aria-hidden="true"></div>
+ <div class="in">
+  <div class="kpi"><div><span>الراتب الإجمالي السنوي</span><b id="kG"></b></div><div><span>تكلفة فوق الراتب</span><b id="kX"></b></div></div>
+  <div class="stack" id="bar" aria-hidden="true"></div>
+  <div class="lg" id="lg"></div>
+  <div id="warns"></div>
+ </div>
+</section>
+</div>
+</div>
+<footer class="foot" style="margin-top:22px"><span>إعداد <b dir="ltr">Osama Alzalabni</b></span><span>أداة إرشادية ولا تُعد استشارة مالية. نسب التأمينات والرسوم السارية في ديسمبر 2026، وتُراجع مع التأمينات وقوى قبل الاعتماد.</span></footer>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('ar-SA');
+const CAP=45000;
+let nat='sa',sys='new',lev=800;
+const CO={new:[['معاشات',.10],['أخطار مهنية',.02],['ساند',.0075]],old:[['معاشات',.09],['أخطار مهنية',.02],['ساند',.0075]],nsa:[['أخطار مهنية',.02]]};
+function seg(id,cb){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b.dataset.v);calc()})}
+seg('nat',v=>{nat=v;$('sysF').hidden=v!=='sa';$('levF').hidden=v==='sa'});
+seg('sys',v=>{sys=v});
+seg('lev',v=>{lev=+v});
+const n=id=>Math.max(0,+$(id).value||0);
+function calc(){
+ const B=n('b'),H=Math.round(B*n('h')/100),T=Math.round(B*n('t')/100),O=n('o'),G=B+H+T+O,y=n('y');
+ const base=Math.min(B+H,CAP),rates=nat==='sa'?CO[sys]:CO.nsa;
+ const gosi=rates.reduce((s,[,r])=>s+base*r,0)*12;
+ const eosYears=Math.min(y,5)*.5+Math.max(y-5,0);
+ const eos=y>0?G*eosYears/y:G*.5;
+ const gov=nat==='sa'?[]:[['المقابل المالي',lev*12],['رخصة العمل',100],['تجديد الإقامة',650]];
+ const rows=[['الراتب الإجمالي',G*12,'--c1',`${fmt(G)} × 12 شهر`],
+  ['التأمينات الاجتماعية',gosi,'--c2',rates.map(([a,r])=>a+' '+(r*100).toLocaleString('ar-SA')+'%').join(' + ')+' من الأساسي والسكن'],
+  ['مخصص نهاية الخدمة',eos,'--c4',y>5?'متوسط سنوي على '+fmt(y)+' سنة':'نصف شهر عن كل سنة من أول 5 سنوات'],
+  ['التأمين الطبي',n('m'),'--c3',''],
+  ...gov.map(([a,v])=>[a,v,'--c3','رسوم حكومية سنوية']),
+  ['تذاكر ومزايا أخرى',n('x'),'--c3','']].filter(r=>r[1]>0);
+ const A=rows.reduce((s,r)=>s+r[1],0);
+ $('rA').textContent=fmt(A)+' ريال';
+ $('rM').textContent='≈ '+fmt(A/12)+' ريال شهرياً · '+(G?(A/(G*12)).toLocaleString('ar-SA',{maximumFractionDigits:2}):'0')+' × الراتب';
+ $('kG').textContent=fmt(G*12);$('kX').textContent=fmt(A-G*12);
+ $('bar').innerHTML=rows.map(([a,v,k])=>`<i style="width:${A?v/A*100:0}%;background:var(${k})" title="${a}"></i>`).join('');
+ $('lg').innerHTML=rows.map(([a,v,k,s])=>`<div style="--k:var(${k})"><em><span>${a}${s?`<small>${s}</small>`:''}</span></em><b>${fmt(v)}</b></div>`).join('')
+  +`<div class="tot"><span>الإجمالي السنوي</span><b>${fmt(A)}</b></div><div class="tot"><span>الشهري</span><b>${fmt(A/12)}</b></div>`;
+ const w=[];
+ if(nat==='sa'&&B+H<4000)w.push('الأساسي مع السكن أقل من 4,000 ريال؛ السعودي يُحتسب في نطاقات كاملاً عند 4,000 فأكثر.');
+ if(B+H>CAP)w.push('الأجر الخاضع للاشتراك تجاوز 45,000 ريال، فانحسبت التأمينات على 45,000 فقط.');
+ w.push('مخصص نهاية الخدمة محسوب على الإجمالي الحالي، ويتغير مع الزيادات وسبب انتهاء العلاقة.');
+ $('warns').innerHTML=w.map(x=>`<div class="warn">${x}</div>`).join('');
+}
+['b','h','t','o','y','m','x'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+}
+</script>
+</body>
+</html>
